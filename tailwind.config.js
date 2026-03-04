@@ -1,0 +1,63 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        sand: {
+          50: '#faf8f5',
+          100: '#f5f1ea',
+          200: '#e8dfd0',
+          300: '#dbc8ad',
+          400: '#c9ab85',
+          500: '#b8916a',
+          600: '#a67a5a',
+          700: '#8b6449',
+          800: '#72533e',
+          900: '#5e4536',
+        },
+        ivory: {
+          50: '#fefdfb',
+          100: '#fdfaf5',
+          200: '#fbf5eb',
+          300: '#f7edd9',
+          400: '#f0dfc0',
+          500: '#e6cca3',
+          600: '#d9b686',
+          700: '#c79c6a',
+          800: '#b28456',
+          900: '#9a7049',
+        },
+        deepgreen: {
+          50: '#f2f7f4',
+          100: '#e0ebe4',
+          200: '#c3d8ca',
+          300: '#9cbda8',
+          400: '#6f9a81',
+          500: '#4f7d63',
+          600: '#3d644f',
+          700: '#325140',
+          800: '#2a4236',
+          900: '#23372d',
+        },
+        copper: {
+          50: '#fdf6f3',
+          100: '#fae9e1',
+          200: '#f5d3c4',
+          300: '#ecb39a',
+          400: '#e08b6f',
+          500: '#d66a4c',
+          600: '#c5533d',
+          700: '#a54334',
+          800: '#883a30',
+          900: '#70332b',
+        },
+      },
+      fontFamily: {
+        serif: ['Merriweather', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+};
